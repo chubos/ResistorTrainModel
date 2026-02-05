@@ -1,0 +1,26 @@
+# Środowisko wirtualne
+.venv/
+venv/
+ENV/
+
+# Dane i rozpakowane zbiory (z obrazka)
+dataset_extracted/
+database.zip
+
+# Wyniki treningów YOLO (folder runs)
+runs/
+
+# Pliki modeli (wag)
+*.pt
+*.tflite
+*.onnx
+
+# Pliki tymczasowe i bazy danych PyCharm
+.idea/
+cmake-build-*/
+*.pyc
+__pycache__/
+
+# Logi i pliki tymczasowe
+*.log
+.DS_Store
